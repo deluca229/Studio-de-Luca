@@ -30,7 +30,7 @@ h1{font:normal clamp(48px,6.6vw,92px)/.98 Georgia,serif;letter-spacing:-.045em;m
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:var(--white);transition:transform .3s,box-shadow .3s}.product:hover{transform:translateY(-6px);box-shadow:0 18px 35px #33271912}
 .product-visual{height:300px;background:linear-gradient(145deg,#e1d8ca,#c5b7a3);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .product-visual:before{display:none}
-.product-visual img{width:100%;height:100%;object-fit:cover;display:block}background:linear-gradient(100deg,#987653,#d0b18a 48%,#886747);box-shadow:14px 18px 25px #55402c44;border-radius:3px;transform:rotate(-6deg)}
+.product-visual img{width:100%;height:100%;object-fit:cover;display:block}
 .product:nth-child(2) .product-visual{background:linear-gradient(145deg,#ddd7cd,#b8aa97)}.product:nth-child(2) .product-visual:before{width:55%;height:28%;border-radius:50% 50% 8px 8px;transform:rotate(5deg)}
 .product:nth-child(3) .product-visual{background:linear-gradient(145deg,#e8e1d6,#c6b8a5)}.product:nth-child(3) .product-visual:before{width:32%;height:62%;transform:rotate(3deg)}
 .product-info{padding:22px}.product-info h3{font:normal 23px Georgia,serif;margin:0 0 8px}.product-info p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 14px}.price{font-size:12px;letter-spacing:.12em}
@@ -71,7 +71,9 @@ footer{padding:30px 7vw;background:var(--ink);color:#eee8dd;display:flex;justify
   <div class="section-head fade"><div><div class="eyebrow">Utvalt hantverk</div><h2>Våra produkter</h2></div><p>Små serier · Handgjort</p></div>
   <div class="tools"><input id="search" type="search" placeholder="Sök bland produkterna..." aria-label="Sök produkter"></div>
   <div class="products" id="productGrid">
-    <article class="product fade" data-name="Träbricka serveringsbricka"><div class="product-visual" role="WIN_20261223_18_30_31_Pro.jpg" aria-label="Illustration av träbricka"></div><div class="product-info"><h3>Träbricka</h3><p>En enkel och tidlös detalj för hemmet.</p><div class="price">400kr</div></div></article>
+    <article class="product fade" data-name="Träbricka serveringsbricka"><div class="product-visual">
+<img src="WIN_20261223_18_30_31_Pro.jpg" alt="Träbricka från STUDIO DE LUCA">
+</div><div class="product-info"><h3>Träbricka</h3><p>En enkel och tidlös detalj för hemmet.</p><div class="price">400kr</div></div></article>
     <article class="product fade" data-name="Skål träskål"><div class="product-visual" role="img" aria-label="Illustration av träskål"></div><div class="product-info"><h3>Träskål</h3><p>Naturlig form med ett varmt uttryck.</p><div class="price">KOMMER SNART</div></div></article>
     <article class="product fade" data-name="Inredningsdetalj trä"><div class="product-visual" role="img" aria-label="Illustration av träföremål"></div><div class="product-info"><h3>Inredningsdetalj</h3><p>Handgjord design med karaktär.</p><div class="price">KOMMER SNART</div></div></article>
   </div>
