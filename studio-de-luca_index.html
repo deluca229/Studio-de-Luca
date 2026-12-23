@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1ea" />
+    <meta name="description" content="Handgjorda träföremål med omtanke om material, form och vardag. Upptäck STUDIO DE LUCA." />
+    <title>STUDIO DE LUCA — Trä, form & omtanke</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Fri frakt över 1 200 kr <span>·</span> Tillverkat för att hålla</div>
+    <header class="site-header">
+      <button class="menu-toggle icon-button" aria-label="Öppna meny" data-action="menu">☰</button>
+      <a class="wordmark" href="#" data-view="home" aria-label="STUDIO DE LUCA startsida">STUDIO DE LUCA<span>TRÄ, FORM & OMTANKE</span></a>
+      <nav class="main-nav" id="main-nav">
+        <a href="#" data-view="shop">BUTIK</a>
+        <a href="#" data-view="about">VÅR HISTORIA</a>
+        <a href="#" data-view="contact">KONTAKT</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" aria-label="Sök" data-action="search">⌕</button>
+        <button class="icon-button account-toggle" aria-label="Mitt konto" data-view="account">♙</button>
+        <button class="cart-trigger" data-action="cart" aria-label="Visa varukorg">VARUKORG <span class="cart-count">0</span></button>
+      </div>
+    </header>
+    <div class="search-bar" id="search-bar">
+      <input id="search-input" type="search" placeholder="Sök efter något fint…" aria-label="Sök produkter" />
+      <button class="text-button" data-action="search-submit">SÖK ↗</button>
+    </div>
+
+    <main id="app"></main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div><a class="wordmark footer-wordmark" href="#" data-view="home">STUDIO DE LUCA<span>TRÄ, FORM & OMTANKE</span></a><p>Småskaligt tillverkat i Sverige.<br />Gjort för att användas och älskas länge.</p></div>
+        <div><h3>UPPTÄCK</h3><a href="#" data-view="shop">Alla produkter</a><a href="#" data-view="about">Vår historia</a><a href="#" data-view="contact">Kontakta oss</a></div>
+        <div><h3>HÅLL KONTAKTEN</h3><p>Anteckningar från verkstaden, nya släpp och annat fint.</p><form class="newsletter" id="newsletter-form"><input type="email" placeholder="Din e-postadress" required /><button aria-label="Prenumerera">↗</button></form></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 STUDIO DE LUCA</span><span>Handgjort med omsorg i Sverige</span><a href="#" data-view="admin">ADMIN</a></div>
+    </footer>
+
+    <div class="scrim" id="scrim" data-action="close-panels"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Varukorg">
+      <div class="drawer-heading"><div><span class="eyebrow">DIN VARUKORG</span><h2>Utvalda favoriter</h2></div><button class="icon-button" data-action="close-panels" aria-label="Stäng">×</button></div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="drawer-bottom"><div class="subtotal"><span>Delsumma</span><strong id="cart-subtotal">0 kr</strong></div><p>Frakt och eventuell rabatt räknas ut i kassan.</p><button class="button button-dark full-width" data-action="checkout">TILL KASSAN <span>↗</span></button><button class="continue-link" data-action="close-panels">Fortsätt upptäcka</button></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
